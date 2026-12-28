@@ -462,9 +462,19 @@ export default function App() {
             </div>
           </div>
           <div style={{ display: 'flex', gap: 16, alignItems: 'center', flexWrap: 'wrap' }}>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-              <Phone size={14} /> 0424-5947007
-            </span>
+            <a
+              href="tel:+584265530059"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 5,
+                color: 'inherit',
+                textDecoration: 'none',
+                fontWeight: 600,
+              }}
+            >
+              <Phone size={14} /> +58 426-5530059
+            </a>
             <a
               href="https://www.instagram.com/dr.publioalvarado/"
               target="_blank"

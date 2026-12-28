@@ -51,7 +51,7 @@ export default function HomeView({
 
   const todayEntry = logs[todayISO] || {}
   const waClinicUrl = buildWhatsAppLink(
-    doctorSettings?.phoneDigits || '04245947007',
+    doctorSettings?.whatsappInternational || doctorSettings?.phoneDigits || '584265530059',
     'Hola Dr. Publio Alvarado, deseo información para agendar una consulta.'
   )
 
@@ -103,9 +103,13 @@ export default function HomeView({
             <span className="hero-meta-item">
               <MapPin size={15} /> Centro Profesional Arca, 2do Piso
             </span>
-            <span className="hero-meta-item">
-              <Phone size={15} /> 0424-5947007
-            </span>
+            <a
+              href="tel:+584265530059"
+              className="hero-meta-item"
+              style={{ color: 'inherit', textDecoration: 'none' }}
+            >
+              <Phone size={15} /> {doctorSettings?.phone || '+58 426-5530059'}
+            </a>
           </div>
         </div>
 

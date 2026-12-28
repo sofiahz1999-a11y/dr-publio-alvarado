@@ -37,7 +37,7 @@ export default function GalleryView({ doctorSettings, mediaGallery, onNavigate }
   const [lightboxItem, setLightboxItem] = useState(null)
 
   const waUrl = buildWhatsAppLink(
-    doctorSettings?.phoneDigits || '04245947007',
+    doctorSettings?.whatsappInternational || doctorSettings?.phoneDigits || '584265530059',
     'Hola Dr. Publio Alvarado, te escribo desde tu app del consultorio.'
   )
 
@@ -129,7 +129,10 @@ export default function GalleryView({ doctorSettings, mediaGallery, onNavigate }
           <li>
             <Phone size={17} color="var(--teal-700)" style={{ flexShrink: 0, marginTop: 2 }} />
             <span>
-              0424-5947007 ·{' '}
+              <a href="tel:+584265530059" style={{ color: 'inherit', textDecoration: 'none', fontWeight: 600 }}>
+                {doctorSettings?.phone || '+58 426-5530059'}
+              </a>{' '}
+              ·{' '}
               <a
                 href={waUrl}
                 target="_blank"

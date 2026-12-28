@@ -269,7 +269,7 @@ function buildSeedDb() {
       title: 'Jornada de Control Ginecológico Integral',
       category: 'promotion',
       messageTemplate:
-        'Hola {nombre} ✨ Te invitamos a mantener al día tu salud femenina. Consulta ginecológica + Ecografía + Citología previa cita en el Centro Profesional Arca, 2do Piso. Escríbenos al 0424-5947007 para apartar tu horario.',
+        'Hola {nombre} ✨ Te invitamos a mantener al día tu salud femenina. Consulta ginecológica + Ecografía + Citología previa cita en el Centro Profesional Arca, 2do Piso. Escríbenos al +58 426-5530059 para apartar tu horario.',
       audienceType: 'all',
       recipientIds: patients.map((p) => p.id),
       sentViaWhatsAppIds: ['pat-1'],
@@ -313,7 +313,7 @@ function buildSeedDb() {
       type: 'image',
       title: 'Horarios de Atención · Previa Cita',
       caption:
-        'Lunes, Miércoles y Viernes a partir de las 3:00 PM en el Centro Profesional Arca, 2do Piso. Contacto directo: 0424-5947007.',
+        'Lunes, Miércoles y Viernes a partir de las 3:00 PM en el Centro Profesional Arca, 2do Piso. Contacto directo: +58 426-5530059.',
       url: './media/post-horarios.jpg',
       videoUrl: '',
       category: 'Horarios',
@@ -351,9 +351,9 @@ function buildSeedDb() {
       pin: '2026',
       name: 'Dr. Publio Alvarado',
       specialty: 'Médico Especialista en Gineco-Obstetricia',
-      phone: '0424-5947007',
-      phoneDigits: '04245947007',
-      whatsappInternational: '584245947007',
+      phone: '+58 426-5530059',
+      phoneDigits: '584265530059',
+      whatsappInternational: '584265530059',
       instagramHandle: '@dr.publioalvarado',
       instagramUrl: 'https://www.instagram.com/dr.publioalvarado/',
       location: 'Centro Profesional Arca, 2do Piso',
@@ -380,7 +380,27 @@ function buildSeedDb() {
 function readLocalDb() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
-    if (raw) return JSON.parse(raw)
+    if (raw) {
+      const parsed = JSON.parse(raw)
+      if (parsed?.doctorSettings && parsed.doctorSettings.phoneDigits !== '584265530059') {
+        parsed.doctorSettings.phone = '+58 426-5530059'
+        parsed.doctorSettings.phoneDigits = '584265530059'
+        parsed.doctorSettings.whatsappInternational = '584265530059'
+        for (const item of parsed.mediaGallery || []) {
+          if (item.caption) item.caption = item.caption.replaceAll('0424-5947007', '+58 426-5530059')
+        }
+        for (const camp of parsed.campaigns || []) {
+          if (camp.messageTemplate) {
+            camp.messageTemplate = camp.messageTemplate.replaceAll('0424-5947007', '+58 426-5530059')
+          }
+        }
+        for (const msg of parsed.patientInbox || []) {
+          if (msg.body) msg.body = msg.body.replaceAll('0424-5947007', '+58 426-5530059')
+        }
+        writeLocalDb(parsed)
+      }
+      return parsed
+    }
   } catch {
     // ignore storage errors
   }

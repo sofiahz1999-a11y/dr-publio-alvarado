@@ -35,7 +35,7 @@ test('full clinic API and static media suite', async () => {
     const bootRes = await fetch(`${baseUrl}/api/bootstrap`)
     assert.equal(bootRes.status, 200)
     const boot = await bootRes.json()
-    assert.equal(boot.doctorSettings.phone, '0424-5947007')
+    assert.equal(boot.doctorSettings.phone, '+58 426-5530059')
     assert.equal(boot.patients.length, 6)
     assert.equal(boot.mediaGallery.length, 4)
 

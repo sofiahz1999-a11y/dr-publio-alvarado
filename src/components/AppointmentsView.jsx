@@ -132,14 +132,14 @@ export default function AppointmentsView({
         </div>
         <a
           href={buildWhatsAppLink(
-            doctorSettings?.phoneDigits || '04245947007',
+            doctorSettings?.whatsappInternational || doctorSettings?.phoneDigits || '584265530059',
             'Hola, quisiera consultar disponibilidad con el Dr. Publio Alvarado.'
           )}
           target="_blank"
           rel="noreferrer"
           className="btn btn-whatsapp btn-sm"
         >
-          <MessageCircle size={16} /> Escribir al 0424-5947007
+          <MessageCircle size={16} /> Escribir al +58 426-5530059
         </a>
       </div>
 
@@ -183,7 +183,7 @@ export default function AppointmentsView({
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <a
                 href={buildWhatsAppLink(
-                  doctorSettings?.phoneDigits || '04245947007',
+                  doctorSettings?.whatsappInternational || doctorSettings?.phoneDigits || '584265530059',
                   `Hola, soy ${confirmedApt.patientName}. Acabo de agendar mi cita de ${confirmedApt.serviceName} con el Dr. Publio Alvarado para el ${confirmedApt.date} a las ${confirmedApt.time}. ¿Me confirman por favor?`
                 )}
                 target="_blank"
@@ -397,7 +397,7 @@ export default function AppointmentsView({
               <div style={{ display: 'flex', gap: 9 }}>
                 <Phone size={17} color="var(--teal-700)" style={{ flexShrink: 0, marginTop: 2 }} />
                 <div>
-                  <strong>0424-5947007</strong>
+                  <strong>+58 426-5530059</strong>
                   <div style={{ color: 'var(--navy-500)' }}>Llamadas y WhatsApp</div>
                 </div>
               </div>
@@ -456,7 +456,7 @@ export default function AppointmentsView({
                       <div style={{ display: 'flex', gap: 8, marginTop: 4, flexWrap: 'wrap' }}>
                         <a
                           href={buildWhatsAppLink(
-                            doctorSettings?.phoneDigits || '04245947007',
+                            doctorSettings?.whatsappInternational || doctorSettings?.phoneDigits || '584265530059',
                             `Hola, soy ${apt.patientName}. Escribo sobre mi cita de ${apt.serviceName} el ${apt.date} a las ${apt.time}.`
                           )}
                           target="_blank"

@@ -39,7 +39,7 @@ function nextConsultationDate(fromDate, offsetCount = 0) {
 export function formatPhoneForWhatsApp(rawPhone) {
   const digits = String(rawPhone || '').replace(/\D/g, '')
   if (!digits) return ''
-  // Venezuelan local mobile/landline starting with 0 (e.g. 04245947007 -> 584245947007)
+  // Venezuelan local mobile/landline starting with 0 (e.g. 04265530059 -> 584265530059)
   if (digits.startsWith('0') && digits.length === 11) {
     return `58${digits.slice(1)}`
   }
@@ -296,7 +296,7 @@ function buildSeedData() {
       title: 'Jornada de Control Ginecológico Integral',
       category: 'promotion',
       messageTemplate:
-        'Hola {nombre} ✨ Te invitamos a mantener al día tu salud femenina. Consulta ginecológica + Ecografía + Citología previa cita en el Centro Profesional Arca, 2do Piso. Escríbenos al 0424-5947007 para apartar tu horario.',
+        'Hola {nombre} ✨ Te invitamos a mantener al día tu salud femenina. Consulta ginecológica + Ecografía + Citología previa cita en el Centro Profesional Arca, 2do Piso. Escríbenos al +58 426-5530059 para apartar tu horario.',
       audienceType: 'all',
       recipientIds: patients.map((p) => p.id),
       sentViaWhatsAppIds: ['pat-1'],
@@ -332,7 +332,7 @@ function buildSeedData() {
       title: 'Conoce al Dr. Publio Alvarado',
       caption:
         'Ginecólogo Obstetra en el Centro Profesional Arca, Barquisimeto. Control prenatal, consulta ginecológica, ecografías, citologías y colposcopias.',
-      url: '/media/post-conoce-doctor.jpg',
+      url: './media/post-conoce-doctor.jpg',
       videoUrl: '',
       category: 'Servicios',
       dateLabel: 'Consultorio',
@@ -343,8 +343,8 @@ function buildSeedData() {
       type: 'image',
       title: 'Horarios de Atención · Previa Cita',
       caption:
-        'Lunes, Miércoles y Viernes a partir de las 3:00 PM en el Centro Profesional Arca, 2do Piso. Contacto directo: 0424-5947007.',
-      url: '/media/post-horarios.jpg',
+        'Lunes, Miércoles y Viernes a partir de las 3:00 PM en el Centro Profesional Arca, 2do Piso. Contacto directo: +58 426-5530059.',
+      url: './media/post-horarios.jpg',
       videoUrl: '',
       category: 'Horarios',
       dateLabel: 'Agenda',
@@ -356,7 +356,7 @@ function buildSeedData() {
       title: '31 Años de Vocación Médica · UCLA',
       caption:
         '¡Felices 31 años de graduado! Promoción 32 de Médicos Cirujanos de la UCLA. Toda una vida de dedicación, servicio y compromiso con nuestras pacientes.',
-      url: '/media/post-31-anios.jpg',
+      url: './media/post-31-anios.jpg',
       videoUrl: '',
       category: 'Trayectoria',
       dateLabel: 'Aniversario',
@@ -368,7 +368,7 @@ function buildSeedData() {
       title: 'Formación Académica y Especialidad',
       caption:
         'Médico Cirujano General egresado de la UCLA y Especialista en Gineco-Obstetricia egresado de la Universidad de Carabobo.',
-      url: '/media/post-bio-ucla.jpg',
+      url: './media/post-bio-ucla.jpg',
       videoUrl: '',
       category: 'Perfil',
       dateLabel: 'Formación',
@@ -386,9 +386,9 @@ function buildSeedData() {
         'Médico Especialista en Gineco-Obstetricia — Universidad de Carabobo',
         'Más de 31 años de trayectoria y vocación médica',
       ],
-      phone: '0424-5947007',
-      phoneDigits: '04245947007',
-      whatsappInternational: '584245947007',
+      phone: '+58 426-5530059',
+      phoneDigits: '584265530059',
+      whatsappInternational: '584265530059',
       instagramHandle: '@dr.publioalvarado',
       instagramUrl: 'https://www.instagram.com/dr.publioalvarado/',
       location: 'Centro Profesional Arca, 2do Piso',

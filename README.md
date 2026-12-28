@@ -6,7 +6,7 @@ Aplicación web móvil (PWA) diseñada para el consultorio del **Dr. Publio Alva
 
 - **Portal de Pacientes**:
   - **Mi Ciclo**: calendario menstrual interactivo con días de período, estimación de ventana fértil y ovulación, marcado de **corazoncito ❤️** (intimidad con o sin protección), registro diario de **pastilla anticonceptiva 💊** (blíster de 21/28 pastillas + racha) y notas/síntomas por día.
-  - **Agenda de Citas**: consultas únicamente en los días de atención (**Lunes, Miércoles y Viernes desde las 3:00 PM · Previa Cita**), servicios reales (*Control prenatal, Consulta ginecológica, Ecografías, Citologías, Colposcopias*) y confirmación directa por WhatsApp (`0424-5947007`).
+  - **Agenda de Citas**: consultas únicamente en los días de atención (**Lunes, Miércoles y Viernes desde las 3:00 PM · Previa Cita**), servicios reales (*Control prenatal, Consulta ginecológica, Ecografías, Citologías, Colposcopias*) y confirmación directa por WhatsApp (`+58 426-5530059`).
   - **Guía Básica de Salud Femenina** y **Galería oficial** (`@dr.publioalvarado`).
   - **Registro de Pacientes** con nombre, número telefónico y fecha de nacimiento + buzón **Avisos del Doctor**.
 - **Panel del Dr. Publio Alvarado (`Modo Doctor`, PIN demo: `2026`)**:

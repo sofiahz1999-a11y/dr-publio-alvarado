@@ -185,13 +185,13 @@ export const MESSAGE_TEMPLATES = [
     category: 'promotion',
     label: 'Promoción / Jornada',
     title: 'Jornada Especial de Salud Femenina',
-    body: '¡Hola {nombre}! 🌸 Este mes tenemos jornada especial en el consultorio del Dr. Publio Alvarado: Consulta ginecológica + Ecografía + Citología previa cita. Atendemos Lunes, Miércoles y Viernes desde las 3:00 PM en el Centro Profesional Arca, 2do Piso. Escríbenos al 0424-5947007 para reservar tu cupo.',
+    body: '¡Hola {nombre}! 🌸 Este mes tenemos jornada especial en el consultorio del Dr. Publio Alvarado: Consulta ginecológica + Ecografía + Citología previa cita. Atendemos Lunes, Miércoles y Viernes desde las 3:00 PM en el Centro Profesional Arca, 2do Piso. Escríbenos al +58 426-5530059 para reservar tu cupo.',
   },
   {
     id: 'tpl-reminder',
     category: 'reminder',
     label: 'Recordatorio de Cita / Control',
     title: 'Recordatorio de tu control con el Dr. Publio Alvarado',
-    body: 'Hola {nombre} 👋 Te saludamos del consultorio del Dr. Publio Alvarado. Te recordamos la importancia de mantener al día tu control ginecológico o prenatal. Consultas Lunes, Miércoles y Viernes a partir de las 3:00 PM (previa cita) en el Centro Profesional Arca, 2do Piso. Agenda fácil desde nuestra app o al 0424-5947007.',
+    body: 'Hola {nombre} 👋 Te saludamos del consultorio del Dr. Publio Alvarado. Te recordamos la importancia de mantener al día tu control ginecológico o prenatal. Consultas Lunes, Miércoles y Viernes a partir de las 3:00 PM (previa cita) en el Centro Profesional Arca, 2do Piso. Agenda fácil desde nuestra app o al +58 426-5530059.',
   },
 ]
